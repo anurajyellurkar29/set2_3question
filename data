@@ -1,0 +1,15 @@
+
+
+
+
+sudo apt update
+sudo apt install docker.io -y
+sudo systemctl start docker
+sudo systemctl enable docker
+
+docker build -t set2_3question .
+docker images
+
+sudo docker run -d -p 80:80 set2_3question
+sudo docker ps
+http://<EC2_PUBLIC_IP>
