@@ -1,3 +1,5 @@
+//static website hosting on ec2
+
 sudo apt update
 sudo apt install docker.io git -y
 sudo systemctl start docker
@@ -14,3 +16,20 @@ sudo docker images
 sudo docker run -d -p 80:80 college-website
 sudo docker ps
 http://<EC2_PUBLIC_IP>
+
+---------------------------------------------------------------------------
+// nginx website  on ec2 
+
+sudo apt update
+
+sudo apt install docker.io -y
+
+sudo systemctl start docker
+
+sudo systemctl enable docker
+
+sudo docker pull nginx
+
+sudo docker run -d -p 80:80 nginx
+
+----------------------------------------------------------------------------
